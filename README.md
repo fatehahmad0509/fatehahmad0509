@@ -2,7 +2,7 @@
 
 **Backend & Full-Stack Web Developer | Web Application Security**
 
-I started my software journey by building backend applications, REST APIs, database systems, and AI-powered applications. I combine my passion for **Backend & Full-Stack Web Development** with a growing understanding of **Web Application Security** and **Penetration Testing** to build robust, secure-by-design applications.
+I started my software journey by building backend applications, REST APIs, database systems, and AI-powered applications. I combine my passion for **Backend & Full-Stack Web Development** with a growing understanding of **Web Application Security** and **Web Penetration Testing** to build robust, secure-by-design applications.
 
 My background in development helps me understand how web applications, APIs, databases, authentication systems, and server-side logic are built — and how they can be tested and secured against vulnerabilities.
 
@@ -25,7 +25,7 @@ My background in development helps me understand how web applications, APIs, dat
 
 ---
 
-## 🛡️ Web Security & Pentesting
+## 🛡️ Web Security & Web Pentesting
 
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6600?style=for-the-badge&logo=burp-suite&logoColor=white)
 
@@ -51,9 +51,7 @@ My background in development helps me understand how web applications, APIs, dat
 ### 💻 Development & Backend Projects
 
 - 🤖 **Nova AI (Web Edition)** – AI assistant built with FastAPI and PostgreSQL
-- 🤖 **Nova AI (Terminal Edition)** – AI assistant using Google GenAI and SQLite
-- 🍽️ **Mr.Food** – AI-powered recipe and nutrition tracking application
-- 💬 **MessageLMS Web Edition** – Real-time messaging platform using WebSocket and PostgreSQL
+- 🍽️ **Mr.Food v1/v2** – AI-powered recipe and nutrition tracking application
 - 📚 **Cookie Learn** – Language learning platform using React, TypeScript, FastAPI & PostgreSQL
 
 ### 🛡️ Security & Pentesting Writeups
