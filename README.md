@@ -50,10 +50,10 @@ My background in development helps me understand how web applications, APIs, dat
 
 ### 💻 Development & Backend Projects
 
-- [🤖 **Nova AI (Web Edition)**  – AI assistant built with FastAPI and PostgreSQL](https://github.com/fatehahmad0509/Nova-AI-Web-Edition)**
-- [🍽️ **Mr.Food v2**  – AI-powered recipe and nutrition tracking application](https://github.com/fatehahmad0509/Mr-Food-v2)**
-- [📚 **Postify**  – A blog site where users can share content using images and videos](https://github.com/fatehahmad0509/Postify)**
-- [📚 **AI Slop**  – A small AI-content detector (aiornot.com style).](https://github.com/fatehahmad0509/AI-Slop)**
+- [🤖 **Nova AI (Web Edition)**](https://github.com/fatehahmad0509/Nova-AI-Web-Edition) – AI assistant built with FastAPI and PostgreSQL
+- [🍽️ **Mr.Food v2**](https://github.com/fatehahmad0509/Mr-Food-v2) – AI-powered recipe and nutrition tracking application
+- [📚 **Postify**](https://github.com/fatehahmad0509/Postify) – A blog site where users can share content using images and videos
+- [📚 **AI Slop**](https://github.com/fatehahmad0509/AI-Slop) – A small AI-content detector (aiornot.com style).
 
 ### 🛡️ Security & Pentesting Writeups
 
