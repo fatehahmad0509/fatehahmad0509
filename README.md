@@ -52,7 +52,7 @@ My background in development helps me understand how web applications, APIs, dat
 
 - [🤖 **Nova AI (Web Edition)**](https://github.com/fatehahmad0509/Nova-AI-Web-Edition) – AI assistant built with FastAPI and PostgreSQL
 - [🍽️ **Mr.Food v2**](https://github.com/fatehahmad0509/Mr-Food-v2) – AI-powered recipe and nutrition tracking application
-- [📚 **Postify**](https://github.com/fatehahmad0509/Postify) – A blog site where users can share content using images and videos
+- [📧 **Postify**](https://github.com/fatehahmad0509/Postify) – A blog site where users can share content using images and videos
 - [📚 **AI Slop**](https://github.com/fatehahmad0509/AI-Slop) – A small AI-content detector (aiornot.com style).
 
 ### 🛡️ Security & Pentesting Writeups
@@ -127,6 +127,17 @@ I have completed various certificates and training programs across **cybersecuri
 📁 **[View my Public Certificates Repository](https://github.com/fatehahmad0509/Public-Certificates)**
 
 The repository contains my publicly shareable certificates and achievements, available in both **English and Turkish**.
+
+---
+
+
+## 👨‍💻 Deployed Projects
+
+📧 **[Postify](https://postify-8aom.onrender.com)**
+
+🍽️ **[Mr.Food v2](https://mr-food-frontend.onrender.com)**
+
+🤖 **[AI Slop](https://ai-slop-backend.onrender.com)**
 
 ---
 
